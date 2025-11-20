@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Profil KinclongWash</title>
+    <style>
+        :root{
+            --bg:#f6f8fb;
+            --card:#ffffff;
+            --accent:#0f74ff;
+            --muted:#6b7280;
+            --radius:12px;
+            font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+        }
+
+        *{box-sizing:border-box;margin:0;padding:0}
+        body{
+            background: linear-gradient(180deg, #f8fbff 0%, var(--bg) 100%);
+            color:#0f1724;
+            line-height:1.5;
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-font-smoothing:grayscale;
+            padding:40px 16px;
+        }
+
+        .container{
+            max-width:1000px;
+            margin:0 auto;
+            background:transparent;
+            padding:24px;
+        }
+
+        header{
+            margin-bottom:20px;
+            display:flex;
+            align-items:center;
+            gap:16px;
+        }
+
+        header .logo{
+            width:64px;height:64px;border-radius:12px;background:var(--card);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(15,23,36,0.06);
+            font-weight:600;color:var(--accent);
+        }
+        h1{font-size:20px;margin:0}
+        p.lead{color:var(--muted);margin-top:6px}
+
+        section#profil{
+            margin-top:8px;
+        }
+
+        #profil h2{
+            font-size:22px;
+            margin-bottom:8px;
+            color:#07203a;
+        }
+
+        .deskripsi{
+            background:var(--card);
+            padding:18px;
+            border-radius:var(--radius);
+            box-shadow:0 6px 18px rgba(15,23,36,0.06);
+            color:var(--muted);
+            margin-bottom:18px;
+        }
+
+        .profil-cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:16px;
+        }
+
+        .card{
+            background:var(--card);
+            padding:18px;
+            border-radius:12px;
+            text-align:center;
+            box-shadow:0 8px 28px rgba(11,23,45,0.06);
+            transition:transform .18s ease, box-shadow .18s ease;
+            display:flex;
+            flex-direction:column;
+            gap:12px;
+            align-items:center;
+        }
+
+        .card img{
+            width:56px;height:56px;
+            filter:grayscale(0.02);
+        }
+
+        .card h3{
+            margin:0;font-size:16px;color:#07203a;
+        }
+
+        .card p{
+            color:var(--muted);font-size:14px;margin:0;
+        }
+
+        .card:hover{
+            transform:translateY(-6px);
+            box-shadow:0 18px 38px rgba(11,23,45,0.12);
+        }
+
+        @media (max-width:420px){
+            body{padding:20px 12px}
+            header .logo{width:52px;height:52px}
+            .deskripsi{padding:14px}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo" aria-hidden="true">KW</div>
+            <div>
+                <h1>Profil KinclongWash</h1>
+                <p class="lead">Layanan cuci motor profesional — cepat, bersih, dan ramah lingkungan</p>
+            </div>
+        </header>
+
+        <!-- Bagian Profil -->
+        <section id="profil" aria-labelledby="profil-title">
+            <h2 id="profil-title">Tentang KinclongWash</h2>
+            <p class="deskripsi">
+                <strong>KinclongWash</strong> adalah layanan cuci motor profesional yang berdiri sejak 2020 dan kini telah membuka cabang baru untuk melayani lebih banyak pelanggan.
+                Kami berkomitmen memberikan hasil cuci terbaik dengan menggunakan <em>teknologi modern</em> dan bahan ramah lingkungan.
+            </p>
+
+            <div class="profil-cards">
+                <div class="card" role="article" aria-label="Misi KinclongWash">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1067/1067357.png" alt="Ikon misi">
+                    <h3>Misi Kami</h3>
+                    <p>Memberikan pengalaman mencuci motor yang cepat, bersih, dan nyaman bagi setiap pelanggan.</p>
+                </div>
+
+                <div class="card" role="article" aria-label="Visi KinclongWash">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1041/1041916.png" alt="Ikon visi">
+                    <h3>Visi Kami</h3>
+                    <p>Menjadi pilihan utama layanan cuci motor di Indonesia dengan standar kualitas dan kebersihan terbaik.</p>
+                </div>
+
+                <div class="card" role="article" aria-label="Nilai KinclongWash">
+                    <img src="https://cdn-icons-png.flaticon.com/512/883/883407.png" alt="Ikon nilai">
+                    <h3>Nilai Kami</h3>
+                    <p>Kepercayaan, kebersihan, dan pelayanan prima adalah dasar dari setiap layanan kami.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html></p>

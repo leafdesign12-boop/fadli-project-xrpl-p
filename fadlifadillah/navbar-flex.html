@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar Flexbox</title>
+    <style>
+        .container{
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            border: 2px solid black;
+        }
+        .logo{
+            padding: 15px 10px;
+            background: lightcoral;
+            border: 1px solid red;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .login{
+            padding: 15px 10px;
+            background: blue;
+            border: 1px solid yellow;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .btn-login{
+            padding: 5px 20px;
+            background: yellow;
+            border: none;
+            color: black;
+        }
+        .btn-login:hover{
+            background: orange;
+            color: white;
+            transition: 1s;
+        }
+        .menu{
+             padding: 15px 10px;
+            background: lightblue;
+            border: 1px solid blue;
+            display: flex;
+            align-items: center;
+            justify-content: center; 
+        }
+        .menu-list{
+            list-style: none;
+            display: flex;
+            gap: 5px;
+            padding: 0;
+            margin: 0;
+        }
+        .menu-link{
+            text-decoration: none;
+            color: black;
+            padding: 5px 10px;
+            border: 1px solid black;
+            font-weight: bold;
+        }
+        .menu-link:hover{
+            background: black;
+            color: white;
+        }        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">LOGO</div>
+        <div class="menu">
+            <ul class="menu-list">
+                <li><a href="#" class="menu-link">Home</a></li>
+                <li><a href="#" class="menu-link">profil</a></li>
+                <li><a href="#" class="menu-link">kontak</a></li>
+            </ul>
+        </div>
+        <div class="login">
+            <button class="btn-login">Login</button>
+        </div>
+    </div>
+</body>
+</html>

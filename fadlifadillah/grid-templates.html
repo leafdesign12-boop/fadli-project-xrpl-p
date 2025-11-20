@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Templates</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: 200px 1fr 1fr;
+            grid-template-rows: 100px auto;
+            gap: 10px;
+        }
+        .item{
+            padding: 20px;
+            background: lightcoral;
+            text-align: center;
+            border: 5px solid red;
+        }
+       
+      </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">header (kolom penuh)</div>
+        <div class="item">Sidebar</div>
+        <div class="item">content 1</div>
+        <div class="item">content 2</div>
+        <div class="item">Footer</div>
+    </div>
+    
+</body>
+</html>

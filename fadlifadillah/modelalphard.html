@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <title>Model Alphard SVG</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <style>
+        :root {
+            --body: #e6e8ea;
+            --accent: #e3b900;
+            --tire: #222;
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f7f8fa;
+            color: #222;
+            margin: 0;
+            padding: 32px;
+        }
+        .controls {
+            margin-bottom: 18px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+        .controls label {
+            font-size: 13px;
+            margin-right: 6px;
+        }
+        button {
+            font-size: 13px;
+            padding: 6px 14px;
+            border-radius: 4px;
+            border: none;
+            background: #e3b900;
+            color: #222;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        button:hover {
+            background: #c9a800;
+        }
+        .svg-container {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            padding: 24px;
+            display: inline-block;
+            margin-bottom: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="controls">
+        <label for="bodyColor">Warna bodi:</label>
+        <input type="color" id="bodyColor" value="#e6e8ea">
+        <label for="accentColor">Aksen:</label>
+        <input type="color" id="accentColor" value="#e3b900">
+        <button id="download">Download SVG</button>
+    </div>
+    <div class="svg-container">
+        <svg id="alphardSVG" viewBox="300 100 800 350" width="420" height="180" xmlns="http://www.w3.org/2000/svg">
+            <!-- body -->
+            <path d="M420 120 L500 120 L560 155 L420 155 Z" fill="var(--body)" />
+            <!-- headlights -->
+            <g id="lights">
+                <rect x="1030" y="250" width="18" height="14" rx="3" fill="var(--accent)" />
+                <rect x="1016" y="265" width="10" height="8" rx="2" fill="#fff" opacity="0.7"/>
+            </g>
+            <!-- grille suggestion -->
+            <g transform="translate(920,200)">
+                <rect x="0" y="10" width="70" height="18" rx="6" fill="#1a1f29" opacity="0.22"/>
+                <rect x="0" y="30" width="70" height="8" rx="4" fill="#1a1f29" opacity="0.12"/>
+            </g>
+            <!-- shine/highlight -->
+            <path class="shine" d="M300 150 C420 120 620 120 780 140 L820 155 C640 130 420 130 300 160 Z" fill="#fff" opacity="0.18"/>
+            <!-- wheels -->
+            <g class="wheel">
+                <!-- rear wheel -->
+                <g transform="translate(380,320)">
+                    <circle r="48" fill="var(--tire)" />
+                    <circle r="28" fill="#d0d3d9" />
+                    <circle r="8" fill="#222" />
+                </g>
+                <!-- front wheel -->
+                <g transform="translate(840,320)">
+                    <circle r="48" fill="var(--tire)" />
+                    <circle r="28" fill="#d0d3d9" />
+                    <circle r="8" fill="#222" />
+                </g>
+            </g>
+            <!-- simple door seam lines -->
+            <g stroke="rgba(0,0,0,0.12)" stroke-width="2" fill="none">
+                <path d="M360 160 L360 260" />
+                <path d="M520 160 L520 260" />
+                <path d="M720 160 L720 260" />
+            </g>
+        </svg>
+    </div>
+    <div style="max-width:260px;font-size:13px">
+        <p style="margin-top:0"><strong>Petunjuk cepat</strong></p>
+        <ul>
+            <li>Ubah warna bodi dan aksen dengan picker di atas.</li>
+            <li>Tekan "Download SVG" untuk menyimpan gambar (file .svg murni).</li>
+            <li>Mau detail lebih realistis, interior, atau versi kartun? Minta saja.</li>
+        </ul>
+    </div>
+    <script>
+        const bodyInput = document.getElementById('bodyColor');
+        const accentInput = document.getElementById('accentColor');
+        const svg = document.getElementById('alphardSVG');
+        function setRootVar(name, value){
+            document.documentElement.style.setProperty(name, value);
+        }
+        bodyInput.addEventListener('input', e => setRootVar('--body', e.target.value));
+        accentInput.addEventListener('input', e => setRootVar('--accent', e.target.value));
+        document.getElementById('download').addEventListener('click', ()=>{
+            const serializer = new XMLSerializer();
+            const source = serializer.serializeToString(svg);
+            const blob = new Blob([source], {type: 'image/svg+xml;charset=utf-8'});
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'simple-alphard.svg';
+            document.body.appendChild(a);
+            a.click(); // simulate click
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        });
+        // Initialize colors
+        setRootVar('--body', bodyInput.value);
+        setRootVar('--accent', accentInput.value);
+    </script>
+</body>
+</html>
+        

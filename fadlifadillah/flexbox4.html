@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox align-content</title>
+    <style>
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            border: 2px solid black;
+            margin-bottom: 20px;
+            height: 200px;
+        }
+        .box {
+            width: 80px;
+            height: 30px;
+            background: lightgreen;
+            border: 1px solid green;
+        }
+        .ac-space-between{ align-content: space-between; }
+        .ac-center{ align-content: center; }
+        .ac-flex-start{ align-content: flex-start; }
+    </style>
+</head>
+<body>
+    <h3>align-content: space-berween</h3>
+    <div class="container ac-space-between">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+    </div>
+    <h3>align-content: center</h3>
+    <div class="container ac-center">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+    </div>
+    <h3>align-content: flex-start</h3>
+    <div class="container ac-flex-start">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+    </div>
+</body>
+</html>

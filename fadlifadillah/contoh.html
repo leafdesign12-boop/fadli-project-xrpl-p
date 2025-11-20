@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>KinclongWash - Cuci Motor Profesional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+        body{background:#f8fbfd;color:#333;line-height:1.6}
+        header{background:#2d9cdb;color:#fff;padding:12px 0;position:sticky;top:0;z-index:1000}
+        .container{width:90%;margin:0 auto}
+        nav{display:flex;align-items:center;justify-content:space-between}
+        .brand{font-weight:700;font-size:1.15rem}
+        .nav-links{display:flex;gap:20px;list-style:none}
+        .nav-links a{text-decoration:none;color:#fff;font-weight:500;transition:color .2s}
+        .nav-links a:hover{color:#dff3ff}
+        .hamburger{display:none;cursor:pointer;flex-direction:column;gap:4px}
+        .hamburger span{width:22px;height:3px;background:#fff;border-radius:2px;display:block}
+
+        section{padding:60px 0}
+        /* HOME */
+        #home{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#eaf6fd;border-radius:12px;padding:40px;gap:20px}
+        #home img{width:45%;border-radius:12px;max-width:450px;object-fit:cover}
+        #home .text{width:50%;max-width:650px}
+        #home h2{font-size:2rem;color:#2d9cdb;margin-bottom:12px}
+        #home p{font-size:1.05rem;color:#555;margin-bottom:18px}
+        .btn{display:inline-block;background:#2d9cdb;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600}
+        /* PROFIL */
+        #profil{text-align:center}
+        #profil h2{color:#2d9cdb;font-size:1.6rem;margin-bottom:12px}
+        #profil p{max-width:900px;margin:0 auto;color:#555}
+        /* LAYANAN */
+        #layanan{background:#f1faff;border-radius:12px;padding:40px}
+        #layanan h2{text-align:center;color:#2d9cdb;margin-bottom:30px}
+        .layanan-container{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+        .card{background:#fff;border-radius:12px;padding:20px;width:260px;box-shadow:0 6px 18px rgba(0,0,0,0.07);transition:transform .25s}
+        .card:hover{transform:translateY(-6px)}
+        .card h3{color:#2d9cdb;margin-bottom:8px}
+        .card p{color:#555;font-size:.95rem}
+        /* TESTIMONI */
+        #testimoni{text-align:center}
+        #testimoni h2{color:#2d9cdb;margin-bottom:20px}
+        .testi-container{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}
+        .testi{background:#fff;border-radius:12px;padding:18px;width:280px;box-shadow:0 6px 14px rgba(0,0,0,0.06)}
+        .testi p{font-style:italic;color:#555;margin-bottom:10px}
+        .testi h4{color:#2d9cdb;font-weight:600}
+        /* KONTAK */
+        #kontak{text-align:center}
+        #kontak h2{color:#2d9cdb;margin-bottom:10px}
+        #kontak p{color:#555}
+        #kontak a{color:#2d9cdb;text-decoration:none}
+
+        footer{background:#2d9cdb;color:#fff;text-align:center;padding:14px;margin-top:30px;border-radius:6px}
+
+        @media (max-width:900px){
+            #home img{width:48%}
+            #home .text{width:48%}
+        }
+        @media (max-width:720px){
+            nav{align-items:center}
+            .nav-links{position:absolute;right:10px;top:58px;background:rgba(45,156,219,0.95);flex-direction:column;padding:10px;border-radius:8px;display:none}
+            .nav-links a{color:#fff;padding:8px 12px}
+            .hamburger{display:flex}
+            #home{padding:24px}
+            #home img,#home .text{width:100%}
+            .layanan-container,.testi-container{flex-direction:column;align-items:center}
+        }
+        .nav-open{display:flex !important}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="brand">KinclongWash</div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#profil">Profil</a></li>
+                    <li><a href="#layanan">Layanan</a></li>
+                    <li><a href="#testimoni">Testimoni</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger" aria-label="Buka navigasi">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="home" aria-labelledby="home-title">
+            <div class="text">
+                <h2 id="home-title">KinclongWash — Cuci Motor Profesional</h2>
+                <p>Kami memberikan layanan cuci motor cepat, rapi, dan ramah lingkungan. Teknisi berpengalaman, produk aman untuk cat, dan pilihan paket sesuai kebutuhan.</p>
+                <a class="btn" href="#kontak">Booking Sekarang</a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1542365887-996a1c3b4f24?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=0f3ad0a4d6f8f9f2b1b8f6f9c8e2a2b2" alt="Motor bersih di layanan cuci motor"/>
+        </section>
+
+        <section id="profil" aria-labelledby="profil-title">
+            <h2 id="profil-title">Profil Kami</h2>
+            <p>KinclongWash hadir untuk memenuhi kebutuhan pemilik motor yang ingin kendaraan selalu bersih tanpa repot. Kami mengutamakan kualitas, keamanan cat, serta kepuasan pelanggan. Layanan dapat dilakukan di tempat kami atau layanan antar-jemput sesuai paket.</p>
+        </section>
+
+        <section id="layanan" aria-labelledby="layanan

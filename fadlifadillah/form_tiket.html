@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Tiket</title>
+    <style>
+        body{
+            background-color: lightskyblue;
+            background-image: url();
+            background-size: auto;
+            background-repeat: no-repeat;
+            background-position: center top;
+            background-attachment: fixed;
+        }
+        form{
+            width: 200px;
+            margin: auto;
+            background-color:black ;
+            color: white;
+            padding: 10px;
+        }
+        h1{
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            color: black; 
+        }
+        form label{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 18px;
+            font-weight: bold;
+            color: whitesmoke;
+            text-shadow: 2px 2px 4px black
+        }
+        input, select{
+            width: 100%;
+            margin-top: 30px;
+        }
+        textarea{
+            
+        }
+            
+    </style>
+</head>
+<body>
+    <h1>Form tiket</h1>
+    <hr>
+    <form method="post" action="">
+        <label>Nama</label> <br>
+        <input type="text" name="nama"> <br><br>
+        <label>E-mail</label> <br>
+        <input type="email" name="email"> <br><br>
+        <label>NO Hp/Wa</label> <br>
+        <input type="tel" name="hp"> <br><br>
+        <label>Alamat</label> <br>
+        <textarea name="alamat" cols="35" rows="3"></textarea> <br><br>
+        <label>Tanggal Nonton</label> <br>
+        <input type="date" name="tdl_nonton"> <br><br>
+        <label>Film</label> <br>
+        <select name="film" id="">
+                <option value="Demon slayer">Demon slayer</option>
+                <option value="Superman">Superman</option>
+                <option value="Marvel">Marvel</option>
+            </select>
+        </select>
+
+    </form>
+    
+</body>
+</html>
